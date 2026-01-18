@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Happy Birthday My Love ❤️</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<!-- 🔐 Password Screen -->
+<div id="lockScreen">
+  <h2>💖 Enter Secret Password</h2>
+  <input type="password" id="passInput" placeholder="Password">
+  <button id="unlockBtn">Unlock 💝</button>
+</div>
+
+<!-- 🎵 Music -->
+<button id="playBtn">🎵 Tap to Play Music</button>
+<audio id="bgMusic" loop>
+  <source src="music/song.mp3" type="audio/mpeg">
+</audio>
+
+<div class="container">
+  <h1 id="typing"></h1>
+  <p class="subtitle">Every moment with you is my favorite memory</p>
+
+  <div class="slideshow">
+    <img src="images/p1.jpeg" class="slide active">
+    <img src="images/p2.jpeg" class="slide">
+    <img src="images/p3.jpeg" class="slide">
+    <img src="images/p4.jpeg" class="slide">
+  </div>
+
+  <h2 id="countdown"></h2>
+
+  <p class="message">
+    You are not just special today,<br>
+    you are special every single day of my life 💖<br>
+    I’m so lucky to have you ❤️
+  </p>
+</div>
+
+<div id="hearts"></div>
+<canvas id="fireworks"></canvas>
+
+<script src="script.js"></script>
+</body>
+</html>
